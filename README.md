@@ -1,218 +1,65 @@
-````markdown
-# Shafiqul Islam Sakib
+```markdown
+# Hi, I'm Shafiqul Islam Sakib 👋
 
-### AI Full-Stack Developer · TypeScript · Next.js · RAG · LLM Applications
+### AI Full-Stack Developer | RAG & LLM Integration Specialist
 
-Building production-oriented web applications and AI-powered products with modern TypeScript technologies.
+I architect and deploy production-ready AI-powered SaaS applications. My core focus is bridging the gap between modern web technologies (Next.js, Node.js, TypeScript) and advanced AI capabilities—specifically building complex RAG (Retrieval-Augmented Generation) pipelines, asynchronous worker systems, and real-time AI streaming interfaces.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=flat&logo=vercel&logoColor=white)](https://portfolio-sakib-gamma.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakib669/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:shafiqul.dev@gmail.com)
-
+🇧🇩 Based in Dhaka, Bangladesh | Open to Remote Opportunities
 
 ---
 
-## 👨‍💻 About Me
+### 🛠️ Core Tech Stack
 
-```typescript
-const sakib = {
-  role: "AI Full-Stack Developer",
-  location: "Dhaka, Bangladesh 🇧🇩",
-
-  frontend: [
-    "Next.js",
-    "React",
-    "TypeScript",
-    "Tailwind CSS"
-  ],
-
-  backend: [
-    "Node.js",
-    "Express",
-    "PostgreSQL",
-    "Prisma",
-    "Redis",
-    "BullMQ"
-  ],
-
-  ai: [
-    "RAG",
-    "LangChain.js",
-    "LangGraph",
-    "Google Gemini",
-    "OpenAI",
-    "Embeddings",
-    "Vector Search"
-  ],
-
-  infrastructure: [
-    "Docker",
-    "Vercel",
-    "Render",
-    "Upstash",
-    "Qdrant"
-  ],
-
-  focus: "Building scalable full-stack and AI-powered applications",
-  available: true,
-};
-````
-
-> I build full-stack applications and AI-powered products with **TypeScript, Next.js, Node.js, PostgreSQL, Redis, Docker, and modern LLM tooling**. My current focus is AI application engineering, particularly **RAG systems, embeddings, vector search, LLM integrations, and production-ready SaaS architecture**.
+- **Languages:** TypeScript, JavaScript, SQL
+- **Frontend:** React, Next.js 15 (App Router), Tailwind CSS, shadcn/ui
+- **Backend & APIs:** Node.js, Express.js, REST APIs, Zod Validation
+- **AI / LLM Stack:** LangChain.js, LangGraph, Google Gemini, Groq (LLaMA 3.3), Vapi AI, Prompt Engineering, Embeddings
+- **Databases & Vector Search:** PostgreSQL (Prisma), Supabase, Redis, Qdrant (Vector DB)
+- **Async & Infrastructure:** BullMQ, Docker, Docker Compose
+- **Integrations:** Clerk, NextAuth, Stripe (Webhooks & Subscriptions), RBAC
+- **Cloud & Deployment:** Vercel, Render, Upstash, Qdrant Cloud
 
 ---
 
-## 🛠️ Tech Stack
+### 🚀 Featured Projects
 
-### Frontend
+#### 🧠 [PDF RAG System — AI Document Search & Q&A](#) | [[Live](https://pdf-rag-sable.vercel.app/](#) | [[GitHub](https://github.com/Sakib669/pdf-rag)](#)
+*A full-stack RAG application allowing users to upload PDFs and query document content through semantic search and generative AI.*
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat\&logo=typescript\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat\&logo=javascript\&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat\&logo=react\&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat\&logo=next.js\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat\&logo=tailwindcss\&logoColor=white)
+- **Architecture:** Designed a scalable ingestion pipeline where a Node.js backend queues PDF parsing jobs to **BullMQ/Redis** workers. Workers chunk text, generate **Gemini embeddings**, and store them in **Qdrant Cloud** (Vector DB).
+- **AI Integration:** Utilized **LangChain.js** to perform similarity searches in Qdrant and pass contextual chunks to Gemini for hallucination-free, grounded answers.
+- **Infrastructure:** Fully containerized with **Docker Compose** (separating web app, API, and worker services) for reliable horizontal scaling on Render.
+- *(👉 Check out the [System Architecture Diagram](#) in the repo)*
 
-### Backend & Database
+#### 💼 [TaskFlow — AI-Powered SaaS Task Manager](#) | [[Live](https://task-tracker-zndi.onrender.com/](#) | [[GitHub](https://github.com/Sakib669/task-tracker)](#)
+*A production SaaS platform featuring AI task generation, Kanban boards, and automated subscription billing.*
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat\&logo=node.js\&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat\&logo=express\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat\&logo=postgresql\&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat\&logo=prisma\&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat\&logo=redis\&logoColor=white)
-![BullMQ](https://img.shields.io/badge/BullMQ-E53935?style=flat)
+- **AI Background Processing:** Built an AI task generator using **Groq/LLaMA 3.3**. Natural language goals are sent to **BullMQ** workers to generate structured tasks without blocking the main thread.
+- **Billing & Access:** Implemented **Stripe** recurring billing with webhook handling to automatically upgrade/downgrade user plans and toggle Role-Based Access Control (RBAC).
+- **Performance:** Implemented Redis caching and Zod schema validation to ensure high reliability and fast API responses on Render.
 
-### AI & RAG
+#### 🎙️ [AI Companion — Real-Time Voice Tutor](#) | [[Live](https://saas-app-zkz4.onrender.com/)](#) | [[GitHub](https://github.com/Sakib669/saas-app)](#)
+*A low-latency, voice-based conversational tutoring platform.*
 
-![LangChain](https://img.shields.io/badge/LangChain.js-1C3C3C?style=flat\&logo=langchain\&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat\&logo=google\&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat\&logo=openai\&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-FF4F64?style=flat)
-![RAG](https://img.shields.io/badge/RAG-LLM_Applications-6C5CE7?style=flat)
-
-### DevOps & Tools
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat\&logo=docker\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat\&logo=vercel\&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat\&logo=render\&logoColor=black)
+- **Real-Time Streaming:** Integrated **Vapi AI** and **OpenAI** for bi-directional, low-latency audio streaming, creating a natural conversational learning experience.
+- **Monetization & Limits:** Engineered a Freemium model using **Clerk** for auth and **Redis-based rate limiting** to manage companion creation limits for free vs. pro tiers.
+- **Analytics:** Orchestrated background workers via BullMQ to handle asynchronous session analytics and email triggers post-conversation.
 
 ---
 
-# 🚀 Featured Projects
-
-## 📄 PDF RAG System
-
-Full-stack Retrieval-Augmented Generation application that allows users to upload PDF documents and ask questions against their content.
-
-**Stack:**
-`Next.js` `TypeScript` `Express` `LangChain.js` `Google Gemini` `Qdrant` `Redis` `BullMQ` `Docker` `Clerk`
-
-### Highlights
-
-* Built an asynchronous PDF ingestion pipeline using **BullMQ + Redis**.
-* Extracted and chunked PDF content using **LangChain PDFLoader + RecursiveCharacterTextSplitter**.
-* Generated semantic embeddings using **Google Gemini**.
-* Stored and retrieved document vectors using **Qdrant Cloud**.
-* Implemented retrieval-augmented responses using **Gemini + LangChain.js**.
-* Containerized the backend and worker with **Docker**.
-* Deployed the frontend on **Vercel** and backend infrastructure on **Render**.
-
-🔗 **[Live Demo](https://pdf-rag-sable.vercel.app/)**
-💻 **[Source Code](https://github.com/Sakib669/pdf-rag)**
+### 📈 What I'm Focused On Now
+- Deepening my expertise in **Agentic Workflows** (LangGraph) and advanced **Vector Database** optimizations.
+- Building highly scalable, event-driven microservice architectures.
+- Exploring edge computing for faster LLM inference delivery.
 
 ---
 
-## 📋 TaskFlow — AI SaaS Task Management
+### 📫 Let's Connect
 
-Production-oriented SaaS task management platform combining AI task generation, subscription billing, asynchronous processing, and real-time Kanban workflows.
+- **Email:** shafiqul.dev@gmail.com
+- **LinkedIn:** [linkedin.com/in/sakib669](#)
+- **Portfolio:** [[Insert Portfolio Link](https://portfolio-sakib-gamma.vercel.app/](#)
 
-**Stack:**
-`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Redis` `BullMQ` `Stripe` `Groq AI` `Docker` `Upstash`
-
-### Highlights
-
-* Built the platform using **Next.js App Router, PostgreSQL, Prisma, and TypeScript**.
-* Integrated **Groq AI** to transform natural-language goals into structured tasks.
-* Implemented asynchronous AI processing and Stripe webhook handling with **BullMQ + Redis**.
-* Built a drag-and-drop Kanban workflow with optimistic UI updates.
-* Implemented authentication, RBAC, Zod validation, rate limiting, and structured error handling.
-* Integrated **Stripe subscriptions and webhooks** for SaaS billing.
-* Containerized and deployed the application using **Docker + Render**.
-
-🔗 **[Live Demo](https://taskflow.onrender.com)**
-💻 **[Source Code](https://github.com/Sakib669/task-tracker)**
-
----
-
-## 🎙️ AI Companion — Real-Time Voice Tutor
-
-Real-time AI voice tutoring platform where users can create personalized AI companions and interact through conversational voice sessions.
-
-**Stack:**
-`Next.js` `TypeScript` `Vapi AI` `OpenAI` `Supabase` `Clerk` `Redis` `BullMQ` `Docker`
-
-### Highlights
-
-* Built real-time conversational AI experiences using **Vapi AI + OpenAI**.
-* Optimized audio streaming and session handling to reduce response latency.
-* Implemented multi-tenant authentication and tier-based access using **Clerk + Supabase**.
-* Added distributed Redis rate limiting to protect AI APIs and prevent abuse.
-* Implemented asynchronous background processing using **BullMQ workers**.
-* Containerized and deployed web and worker services using **Docker + Render**.
-
-🔗 **[Live Demo](#)**
-💻 **[Source Code](#)**
-
----
-
-# 🧠 AI Engineering Focus
-
-Currently focused on building practical AI applications rather than model training.
-
-```text
-LLM Applications
-       │
-       ├── RAG
-       │    ├── Document Loading
-       │    ├── Chunking
-       │    ├── Embeddings
-       │    ├── Vector Search
-       │    └── Retrieval Pipelines
-       │
-       ├── LangChain.js
-       ├── LangGraph
-       ├── Gemini / OpenAI
-       ├── AI Agents
-       └── AI-powered SaaS
-```
-
-My current goal is to combine **strong full-stack engineering with practical AI application development**.
-
----
-
-# 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sakib669\&show_icons=true\&hide_border=true\&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sakib669\&layout=compact\&hide_border=true\&theme=transparent)
-
----
-
-# 🤝 Let's Connect
-
-|   Platform   | Link                                                                          |
-| :----------: | :---------------------------------------------------------------------------- |
-|  💼 LinkedIn | [linkedin.com/in/sakib669](https://www.linkedin.com/in/sakib669/)             |
-| 🌍 Portfolio | [portfolio-sakib-gamma.vercel.app](https://portfolio-sakib-gamma.vercel.app/) |
-|   📧 Email   | [shafiqul.dev@gmail.com](mailto:shafiqul.dev@gmail.com)                       |
-|   🐙 GitHub  | [github.com/Sakib669](https://github.com/Sakib669)                            |
-
----
-
-> *"Build things that solve real problems. Then make them production-ready."*
-
-⭐ **If you find my projects useful, consider giving them a star!**
-
-```
+*"Shipping code is easy; shipping reliable, AI-augmented systems is an engineering discipline."*
 ```
