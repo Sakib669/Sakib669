@@ -188,6 +188,18 @@ I architect and deploy **production-grade AI-powered SaaS platforms and distribu
 
 ---
 
+## 📈 Activity & Consistency Graph
+
+<div align="center">
+  <img src="https://github-activity-graph.vercel.app/graph?username=Sakib669&custom_title=Contribution%20Consistency%20Graph&theme=tokyo-night&hide_border=true" width="100%" alt="Sakib's Contribution Consistency Graph" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=Sakib669&theme=tokyonight&hide_border=true&ring=6C63FF&fire=FF6B00&currStreakLabel=6C63FF" height="175" alt="GitHub Streak & Consistency" />
+</div>
+
+---
+
 ## 💼 Why Hire Me?
 
 ```yaml
