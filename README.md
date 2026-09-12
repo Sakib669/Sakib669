@@ -97,46 +97,6 @@ I architect and deploy **production-grade AI-powered SaaS platforms and distribu
 
 ---
 
-## 🏗️ Production AI Pipeline Architecture
-
-Here is how my distributed RAG and AI applications are engineered for fault-tolerant, sub-second execution:
-
-```
-┌──────────────────┐       HTTP / WebSocket       ┌───────────────────────────┐
-│ Client (Next.js) │ ◄──────────────────────────► │ Node.js / App Router API  │
-└────────┬─────────┘                              └─────────────┬─────────────┘
-         │                                                      │
-         │ Upload PDF / Query                                   │ Enqueue Job
-         ▼                                                      ▼
-┌──────────────────┐                              ┌───────────────────────────┐
-│  Upload Storage  │                              │   Redis / BullMQ Queue    │
-└──────────────────┘                              └─────────────┬─────────────┘
-                                                                │
-                  ┌─────────────────────────────────────────────┴─────────────────────────────────────────────┐
-                  ▼                                                                                           ▼
-    ┌────────────────────────────┐                                                              ┌───────────────────────────┐
-    │  Ingestion Worker (BullMQ) │                                                              │   Analytics & Mail Worker │
-    │  - Semantic Chunker (512T) │                                                              │   - Usage Metrics / Logs  │
-    │  - Gemini Embeddings (768D)│                                                              │   - Asynchronous Telemetry│
-    └─────────────┬──────────────┘                                                              └───────────────────────────┘
-                  │ Upsert Vectors
-                  ▼
-    ┌────────────────────────────┐                 Semantic Top-K Match                         ┌───────────────────────────┐
-    │      Qdrant Vector DB      │ ◄─────────────────────────────────────────────────────────── │  LangChain.js Orchestrator│
-    └────────────────────────────┘                                                              └─────────────┬─────────────┘
-                                                                                                              │
-                                                                                                Context Prompt Construction
-                                                                                                              ▼
-                                                                                                ┌───────────────────────────┐
-                                                                                                │  Google Gemini 1.5 Model  │
-                                                                                                │  (Low-Latency Streaming)  │
-                                                                                                └─────────────┬─────────────┘
-                                                                                                              │
-                                                 Streamed Chunks (<280ms) ────────────────────────────────────┘
-```
-
----
-
 ## 🚀 Engineered Case Studies & Featured Projects
 
 ### 🧠 1. [PDF RAG System — Distributed AI Document Search & Q&A](https://pdf-rag-sable.vercel.app/)
@@ -225,19 +185,6 @@ Here is how my distributed RAG and AI applications are engineered for fault-tole
 - **Dynamic Media Optimization:** Integrated **Cloudinary CDN** on-the-fly image resizing and format conversion (WebP/AVIF), accelerating mobile loading performance by **~30%**.
 - **High-Efficiency Search:** Built serverless API routes with MongoDB aggregation pipelines for instant event filtering by category, date, venue, and virtual mode.
 - **Tech Stack:** `Next.js` • `TypeScript` • `MongoDB` • `Cloudinary API` • `Tailwind CSS` • `Vercel`
-
----
-
-## 📊 GitHub Analytics & Engineering Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sakib669&show_icons=true&theme=tokyonight&hide_border=true&title_color=6C63FF&icon_color=00E8A3&text_color=A0AEC0&bg_color=0D1117" height="175" alt="Sakib's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sakib669&layout=compact&theme=tokyonight&hide_border=true&title_color=6C63FF&text_color=A0AEC0&bg_color=0D1117" height="175" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sakib669&theme=tokyonight&hide_border=true&ring=6C63FF&fire=FF6B00&currStreakLabel=6C63FF" height="175" alt="GitHub Streak" />
-</div>
 
 ---
 
