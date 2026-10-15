@@ -4,7 +4,7 @@
 
 ### 🚀 AI Full-Stack Developer & High-Concurrency Systems Engineer
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=620&lines=AI+Full-Stack+%26+Distributed+Systems+Engineer;Production-Ready+RAG+Pipelines+%26+LLMs;Next.js+14+%7C+TypeScript+%7C+LangChain+%7C+Qdrant;BullMQ+Worker+Queues+%7C+Docker+%7C+Stripe)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=620&lines=AI+Full-Stack+%26+Distributed+Systems+Engineer;Production-Ready+RAG+Pipelines+%26+LLMs;Next.js+%7C+TypeScript+%7C+LangChain+%7C+Qdrant;BullMQ+Worker+Queues+%7C+Docker+%7C+Stripe)](https://git.io/typing-svg)
 
 <br/>
 
